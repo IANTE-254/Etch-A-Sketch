@@ -1,0 +1,111 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+   }
+
+   body {
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       background-color: #0f0e0e6a;
+       color: whitesmoke;
+       min-height: 100vh;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       padding: 20px;
+   }
+
+   header {
+       text-align: center;
+       color: white;
+       text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+   }
+
+   h1 {
+       font-size: 2.8rem;
+       margin-bottom: 10px;
+   }
+
+   .controls {
+       display: flex;
+       gap: 15px;
+       margin-bottom: 25px;
+       flex-wrap: wrap;
+       justify-content: center;
+   }
+
+   button {
+       background: #140501;
+       color: white;
+       border: none;
+       padding: 15px 30px;
+       border-radius: 25px;
+       font-size: 1rem;
+       font-weight: 600;
+       cursor: pointer;
+       transition: all 0.3s ease;
+       box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   }
+
+   button:hover {
+       background: #2c2d38;
+       transform: translateY(-2px);
+       box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+   }
+
+   button:active {
+       transform: translateY(0);
+   }
+
+   .color-picker {
+       display: flex;
+       align-items: center;
+       gap: 10px;
+       background: #140501;
+       padding: 15px 30px;
+       border-radius: 25px;
+   }
+
+   .color-picker label {
+       color: white;
+       font-weight: 600;
+   }
+
+   .color-picker input {
+       width: 50px;
+       height: 30px;
+       border: none;
+       border-radius: 5px;
+       cursor: pointer;
+   }
+
+   .sketch-container {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       width: 100%;
+       max-width: 600px;
+       background: white;
+       border-radius: 15px;
+       padding: 25px;
+       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+   }
+
+   .grid-container {
+       width: 100%;
+       display: flex;
+       flex-wrap: wrap;
+       border: 2px solid #ddd;
+       border-radius: 5px;
+       overflow: hidden;
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   }
+
+   .grid-square {
+       background-color: white;
+       transition: background-color 0.2s ease;
+   }
+
+   .grid-square:hover {
+       background-color: #333;
+   }
